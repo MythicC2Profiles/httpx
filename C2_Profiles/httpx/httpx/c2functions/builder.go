@@ -832,7 +832,7 @@ var httpxc2parameters = []c2structs.C2Parameter{
 		DisplayName:   "Kill Date",
 		GroupName:     "Callbacks",
 		Description:   "Date when the agent should stop executing",
-		DefaultValue:  365,
+		DefaultValue:  180,
 		ParameterType: c2structs.C2_PARAMETER_TYPE_DATE,
 		Required:      false,
 		UiPosition:    8,
